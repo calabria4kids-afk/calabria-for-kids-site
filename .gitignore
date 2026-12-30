@@ -1,0 +1,5 @@
+/private-pdfs/*
+!/private-pdfs/.gitkeep
+/payments-worker/.dev.vars
+/payments-worker/.wrangler/
+/payments-worker/node_modules/

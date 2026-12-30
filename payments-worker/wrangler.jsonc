@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "calabria-for-kids-payments",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  "vars": {
+    "PAYPAL_ENV": "sandbox",
+    "SITE_URL": "https://calabria4kids-afk.github.io/calabria-for-kids/"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "calabria-for-kids-payments",
+      "database_id": "be65885c-32eb-4156-87ed-32814f5a8743",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "ALBUMS",
+      "bucket_name": "calabria-for-kids-private-albums"
+    }
+  ]
+}
