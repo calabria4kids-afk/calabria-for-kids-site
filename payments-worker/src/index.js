@@ -1,8 +1,8 @@
 const CATALOG = Object.freeze({
-  pizzo: { title: "La Pietra del Castello", amountCents: 250, file: "albums/pizzo.pdf", downloadName: "La-Pietra-del-Castello.pdf" },
+  pizzo: { title: "Brunello, il gatto del castello", amountCents: 250, file: "albums/pizzo.pdf", downloadName: "La-Pietra-del-Castello.pdf" },
   sila: { title: "Cacio-caccia!", amountCents: 250, file: "albums/sila.pdf", downloadName: "Cacio-caccia.pdf" },
-  tropea: { title: "Il segreto delle cipolle", amountCents: 250, file: "albums/tropea.pdf", downloadName: "Il-segreto-delle-cipolle.pdf" },
-  vibo: { title: "La lamina orfica", amountCents: 250, file: "albums/vibo.pdf", downloadName: "La-lamina-orfica.pdf" },
+  tropea: { title: "Trecce a Tropea", amountCents: 250, file: "albums/tropea.pdf", downloadName: "Il-segreto-delle-cipolle.pdf" },
+  vibo: { title: "Brunello, Nino e la lamina orfica", amountCents: 250, file: "albums/vibo.pdf", downloadName: "La-lamina-orfica.pdf" },
 });
 
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
