@@ -5,7 +5,7 @@
   "compatibility_date": "2026-12-28",
   "workers_dev": true,
   "vars": {
-    "PAYPAL_ENV": "sandbox",
+    "PAYPAL_ENV": "live",
     "SITE_URL": "https://calabria4kids-afk.github.io/calabria-for-kids/"
   },
   "d1_databases": [
